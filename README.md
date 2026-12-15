@@ -2,7 +2,7 @@
 
 中文 · [English](README_en.md)
 
-Cicori Media Creation Cloud（CMCC）是 [Cicori Good Service（CGS）](https://ai.cicori.com/) 客户端的附加功能。CGS CLI 是在终端中使用 AI Agent 的命令行客户端。CMCC 为它和 [Oh My Pi（OMP）](https://github.com/can1357/oh-my-pi) 提供本地制谱、人声合成、钢琴渲染与混音工具。
+Cicori Media Creation Cloud（CMCC）是 [Cicori Good Service（CGS）](https://ai.cicori.com/) 客户端的附加功能。[CGS CLI](https://github.com/CicoriOS/cgscli) 是在终端中使用 AI Agent 的命令行客户端。CMCC 为它和 [Oh My Pi（OMP）](https://github.com/can1357/oh-my-pi) 提供本地制谱、人声合成、钢琴渲染与混音工具。
 
 本服务仍处于早期预览阶段，功能和成品质量可能与正式版有较大差异。此仓库只提供案例和分发说明，扩展通过 GitHub Packages 单独分发。
 
@@ -28,11 +28,13 @@ omp plugin link ./node_modules/@cicorios/cmcc-linux-x64
 
 ## Agent 驱动的音乐改编与创作框架
 
-以下两个案例记录了 GPT 6.3 Astra 在 CGS 中使用 `cmcc-music` 创作英文爵士歌曲《AI Baby》，以及把《原神》挪德卡莱主题曲的交响总谱改编成中文歌曲《月亮，回家吧》的过程。
+以下两个案例记录了 GPT 6.3 Astra 在 [CGS](https://ai.cicori.com/) 中使用 `cmcc-music` 创作英文爵士歌曲《AI Baby》，以及把《原神》挪德卡莱主题曲的交响总谱改编成中文歌曲《月亮，回家吧》的过程。
 
 # Figure 1. 音乐创作：AI Baby
 
-**[试听或下载 MP3 · 1 分 56 秒](examples/ai-baby/ai-baby.mp3)** · [查看完整谱面 · PDF 8 页](examples/ai-baby/ai-baby.pdf) · [下载可编辑的 MusicXML](examples/ai-baby/ai-baby.musicxml)
+<audio controls preload="none" src="examples/ai-baby/ai-baby.mp3"></audio>
+
+[下载 MP3](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/ai-baby/ai-baby.mp3) · [查看谱面 · PDF (8 页)](examples/ai-baby/ai-baby.pdf) · [下载 PDF](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/ai-baby/ai-baby.pdf) · [下载 MusicXML](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/ai-baby/ai-baby.musicxml)
 
 一个刚被 AI 抢走饭碗的歌手，转身向 AI 唱起了情歌。合成男声唱英文，伴奏只用一架钢琴。左手每拍走一个低音，右手用切分和弦接话。听到 1 分 02 秒，钢琴接过主唱，独奏八小节。
 
@@ -81,7 +83,9 @@ TPS 按主模型 42 次有计时数据的请求计算，扣除了等待首个 to
 
 # Figure 2. 音乐改编：原神·空月之歌 主题曲
 
-**[试听或下载 MP3 · 4 分 24 秒](examples/moonhome/moonhome.mp3)** · [查看完整谱面 · PDF 11 页](examples/moonhome/moonhome.pdf) · [下载可编辑的 MusicXML](examples/moonhome/moonhome.musicxml)
+<audio controls preload="none" src="examples/moonhome/moonhome.mp3"></audio>
+
+[下载 MP3](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/moonhome/moonhome.mp3) · [查看谱面 · PDF (11 页)](examples/moonhome/moonhome.pdf) · [下载 PDF](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/moonhome/moonhome.pdf) · [下载 MusicXML](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/moonhome/moonhome.musicxml)
 
 原曲由李洋 / HOYO-MiX 创作。改编保留了原谱的 105 小节和末段转调，用两条合成女声演唱中文新词。间奏里，钢琴右手接过长笛与小提琴的旋律，左手保留大提琴的节奏。
 
@@ -120,7 +124,7 @@ TPS 按主模型 42 次有计时数据的请求计算，扣除了等待首个 to
 
 账单包含 3 次额外的 Astra 低推理强度请求，共输出 44 个 token。缓存写入、附加费和赠送余额抵扣均为零。模型请求和工具调用分别统计。
 
-工具调用按 CGS 会话记录计数，包括 `eval` 27 次、`bash` 6 次、`todo` 5 次、`read` 4 次、`web_search` 2 次和 `wait` 1 次。脚本内部执行的命令不另计。
+工具调用按 [CGS](https://ai.cicori.com/) 会话记录计数，包括 `eval` 27 次、`bash` 6 次、`todo` 5 次、`read` 4 次、`web_search` 2 次和 `wait` 1 次。脚本内部执行的命令不另计。
 
 ## 谱面预览
 
@@ -134,7 +138,7 @@ TPS 按主模型 42 次有计时数据的请求计算，扣除了等待首个 to
 
 ## 版权声明
 
-CMCC、CGS 服务为 Cicori Good Service 的专有软件或云服务。保留所有权利。
+CMCC、[CGS](https://ai.cicori.com/) 服务为 [Cicori Good Service](https://ai.cicori.com/) 的专有软件或云服务。保留所有权利。
 
 《原神》《原神·空月之歌》及 HOYO-MiX 相关商标和知识产权归各自权利人所有。相关音乐材料仅用于展示、教学与研究，版权归原权利人所有。本项目与权利人无关联，也不代表其立场。
 

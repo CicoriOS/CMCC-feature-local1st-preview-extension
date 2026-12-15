@@ -2,7 +2,7 @@
 
 [中文](README.md) · English
 
-Cicori Media Creation Cloud (CMCC) is an add-on for [Cicori Good Service (CGS)](https://ai.cicori.com/). CGS CLI runs AI agents in the terminal. CMCC provides local notation, vocal synthesis, piano rendering and mixing tools for CGS CLI and [Oh My Pi (OMP)](https://github.com/can1357/oh-my-pi). Features and output quality may change before release.
+Cicori Media Creation Cloud (CMCC) is an add-on for [Cicori Good Service (CGS)](https://ai.cicori.com/). [CGS CLI](https://github.com/CicoriOS/cgscli) runs AI agents in the terminal. CMCC provides local notation, vocal synthesis, piano rendering and mixing tools for [CGS CLI](https://github.com/CicoriOS/cgscli) and [Oh My Pi (OMP)](https://github.com/can1357/oh-my-pi). Features and output quality may change before release.
 
 This repository contains examples and distribution instructions. The extension is distributed separately through GitHub Packages.
 
@@ -28,11 +28,13 @@ Restart the host. Enter `/cmcc` to list tools or `/skill:cmcc-music` to start co
 
 ## Agent-driven composition and arrangement
 
-These examples show how GPT 6.3 Astra used `cmcc-music` in CGS to write an English swing song and arrange the Nod-Krai main theme from *Genshin Impact* for Mandarin vocals and piano.
+These examples show how GPT 6.3 Astra used `cmcc-music` in [CGS](https://ai.cicori.com/) to write an English swing song and arrange the Nod-Krai main theme from *Genshin Impact* for Mandarin vocals and piano.
 
 # Figure 1. Original song · AI Baby
 
-**[Listen or download the MP3 · 1:56](examples/ai-baby/ai-baby.mp3)** · [View the full score · 8-page PDF](examples/ai-baby/ai-baby.pdf) · [Download editable MusicXML](examples/ai-baby/ai-baby.musicxml)
+<audio controls preload="none" src="examples/ai-baby/ai-baby.mp3"></audio>
+
+[Download MP3](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/ai-baby/ai-baby.mp3) · [View score · PDF (8 pages)](examples/ai-baby/ai-baby.pdf) · [Download PDF](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/ai-baby/ai-baby.pdf) · [Download MusicXML](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/ai-baby/ai-baby.musicxml)
 
 A singer loses his job to AI and sings it a love song. A single piano backs the synthesized male vocal. The left hand walks the bass line while the right hand answers the singer with syncopated chords. At 1:02, the piano takes an eight-bar solo.
 
@@ -60,7 +62,7 @@ The user then specified piano as the only instrument and asked the agent to look
 | Wallet charge for the run | Approximately CNY 1.56 |
 | Tool calls | 52, including 2 failed calls |
 
-TPS covers 42 timed main-model requests and excludes the wait for each first token. CGS logged 21 `eval`, 13 `todo`, 9 `read`, 4 `bash`, 3 `web_search` and 2 `apply_patch` calls.
+TPS covers 42 timed main-model requests and excludes the wait for each first token. [CGS](https://ai.cicori.com/) logged 21 `eval`, 13 `todo`, 9 `read`, 4 `bash`, 3 `web_search` and 2 `apply_patch` calls.
 
 This run used an earlier version of `SKILL.md`. The updated instructions now call for completing an editable score before synthesizing vocals and accompaniment.
 
@@ -83,7 +85,9 @@ The 68-bar score includes swing markings, English lyrics, chord symbols and both
 
 # Figure 2. Arrangement · Moon, Come Home · 月亮，回家吧
 
-**[Listen or download the MP3 · 4:24](examples/moonhome/moonhome.mp3)** · [View the full score · 11-page PDF](examples/moonhome/moonhome.pdf) · [Download editable MusicXML](examples/moonhome/moonhome.musicxml)
+<audio controls preload="none" src="examples/moonhome/moonhome.mp3"></audio>
+
+[Download MP3](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/moonhome/moonhome.mp3) · [View score · PDF (11 pages)](examples/moonhome/moonhome.pdf) · [Download PDF](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/moonhome/moonhome.pdf) · [Download MusicXML](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/raw/refs/heads/main/examples/moonhome/moonhome.musicxml)
 
 The arrangement retains all 105 measures and the final key change of the original by Yang Li / HOYO-MiX. Two synthesized female voices sing new Chinese lyrics. During the interlude, the pianist’s right hand takes over the flute and violin melodies while the left hand keeps the cello rhythm.
 
@@ -124,7 +128,7 @@ All 45 model requests succeeded. Input, output and cache reads are measured in t
 
 The bill includes three additional low-effort Astra requests that produced 44 tokens in total. Cache writes, surcharges and bonus deductions were zero. Model requests and tool calls are counted separately.
 
-CGS logged 27 `eval`, 6 `bash`, 5 `todo`, 4 `read`, 2 `web_search` and 1 `wait` call. Commands launched within scripts are counted only as part of the enclosing call.
+[CGS](https://ai.cicori.com/) logged 27 `eval`, 6 `bash`, 5 `todo`, 4 `read`, 2 `web_search` and 1 `wait` call. Commands launched within scripts are counted only as part of the enclosing call.
 
 ## Score preview
 
@@ -138,7 +142,7 @@ With Bun and tar installed, run `bun run pack` from the repository root. The res
 
 ## Copyright
 
-CMCC and CGS are proprietary software or cloud services of Cicori Good Service. All rights reserved.
+CMCC and [CGS](https://ai.cicori.com/) are proprietary software or cloud services of [Cicori Good Service](https://ai.cicori.com/). All rights reserved.
 
 Trademarks and intellectual property associated with *Genshin Impact*, *Song of the Welkin Moon* and HOYO-MiX belong to their respective owners. The related music is presented for demonstration, education and research. Copyright remains with the rights holders. This project is unaffiliated with them and does not represent their views.
 
