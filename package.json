@@ -1,0 +1,8 @@
+{
+  "name": "cmcc-feature-local1st-preview-extension",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "pack": "sh scripts/pack.sh"
+  }
+}
