@@ -4,21 +4,16 @@
 
 Cicori Media Creation Cloud（CMCC）是 [Cicori Good Service（CGS）](https://ai.cicori.com/) 客户端的附加功能。[CGS CLI](https://github.com/CicoriOS/cgscli) 是在终端中使用 AI Agent 的命令行客户端。CMCC 为它和 [Oh My Pi（OMP）](https://github.com/can1357/oh-my-pi) 提供本地制谱、人声合成、钢琴渲染与混音工具。
 
-本服务仍处于早期预览阶段，功能和成品质量可能与正式版有较大差异。此仓库只提供案例和分发说明，扩展通过 GitHub Packages 单独分发。
+本服务仍处于早期预览阶段，功能和成品质量可能与正式版有较大差异。此仓库只提供案例和分发说明，扩展通过 GitHub Releases 单独分发。
 
 ### 安装预览版
 
-`1.0.0-preview.2` 已发布至 CicoriOS 私有 GitHub Packages，仅供组织内部使用。安装需要包读取权限、Bun、系统 `tar` 和一个宿主。在用户级 `~/.npmrc` 添加以下配置，将具有 `read:packages` 权限的 GitHub 经典个人访问令牌放在环境变量 `GITHUB_PACKAGES_TOKEN` 中，不要把令牌写进仓库。
-
-```ini
-@cicorios:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
-```
+使用 [Bun](https://bun.sh/) 从[公开发布页](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/releases/tag/v1.0.0-preview.2)安装。需要系统 `tar` 和一个宿主，无需 GitHub 账号、令牌或 `.npmrc`。
 
 在固定的安装目录中运行以下命令。示例为 Linux x64；Windows x64、Apple 芯片 Mac、Intel Mac 请将命令中的 `linux-x64` 分别替换为 `win32-x64`、`darwin-arm64`、`darwin-x64`。按宿主选择一条 `link` 命令。
 
 ```sh
-bun add @cicorios/cmcc-linux-x64@1.0.0-preview.2
+bun add https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/releases/download/v1.0.0-preview.2/cmcc-linux-x64.tgz
 cgs plugin link ./node_modules/@cicorios/cmcc-linux-x64
 # 或使用 OMP：
 omp plugin link ./node_modules/@cicorios/cmcc-linux-x64

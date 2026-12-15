@@ -4,21 +4,16 @@
 
 Cicori Media Creation Cloud (CMCC) is an add-on for [Cicori Good Service (CGS)](https://ai.cicori.com/). [CGS CLI](https://github.com/CicoriOS/cgscli) runs AI agents in the terminal. CMCC provides local notation, vocal synthesis, piano rendering and mixing tools for [CGS CLI](https://github.com/CicoriOS/cgscli) and [Oh My Pi (OMP)](https://github.com/can1357/oh-my-pi). Features and output quality may change before release.
 
-This repository contains examples and distribution instructions. The extension is distributed separately through GitHub Packages.
+This repository contains examples and distribution instructions. The extension is distributed separately through GitHub Releases.
 
 ### Install the preview
 
-`1.0.0-preview.2` is available through private GitHub Packages for internal use at CicoriOS only. Installation requires package read access, Bun, system `tar` and one host. Add these lines to your user-level `~/.npmrc`. Set `GITHUB_PACKAGES_TOKEN` in your environment to a GitHub personal access token (classic) with `read:packages`. Keep the token out of the repository.
-
-```ini
-@cicorios:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
-```
+Install from the [public release](https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/releases/tag/v1.0.0-preview.2) with [Bun](https://bun.sh/), system `tar` and one host. No GitHub account, token or `.npmrc` is required.
 
 Run these commands in a permanent installation directory. For Windows x64, Apple Silicon or Intel Macs, replace `linux-x64` throughout with `win32-x64`, `darwin-arm64` or `darwin-x64`, respectively. Choose one `link` command for your host.
 
 ```sh
-bun add @cicorios/cmcc-linux-x64@1.0.0-preview.2
+bun add https://github.com/CicoriOS/CMCC-feature-local1st-preview-extension/releases/download/v1.0.0-preview.2/cmcc-linux-x64.tgz
 cgs plugin link ./node_modules/@cicorios/cmcc-linux-x64
 # Or, for OMP:
 omp plugin link ./node_modules/@cicorios/cmcc-linux-x64
